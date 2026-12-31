@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Tech in the Car</title>
+	<atom:link href="https://techinthecar.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://techinthecar.com/</link>
+	<description>Car Tech, CarPlay &#38; EV Reviews</description>
+	<lastBuildDate>Sun, 06 Dec 2026 23:16:56 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://techinthecar.com/wp-content/uploads/2020/08/cropped-Screenshot-2020-07-17-at-00.32.41-fit_32_32.png</url>
+	<title>Tech in the Car</title>
+	<link>https://techinthecar.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">177849334</site>	<item><title>XPENG L03 UK Review: Better Than a Tesla Model Y?</title><link>https://techinthecar.com/xpeng-l03-uk-review-better-than-a-tesla-model-y/</link><pubDate>Fri, 25 Dec 2026 13:16:37 +0000</pubDate><guid isPermaLink="true">https://techinthecar.com/xpeng-l03-uk-review-better-than-a-tesla-model-y/</guid><description>I take the XPENG L03 out on British B roads to see how it copes in the UK. Before this I&#x27;d only seen it in the studio in Germany, so this is my first drive.</description></item>
+<item><title>Better Than Waze? 6 Months With Road Angel Pure Sync</title><link>https://techinthecar.com/better-than-waze-6-months-with-road-angel-pure-sync/</link><pubDate>Mon, 21 Dec 2026 14:19:38 +0000</pubDate><guid isPermaLink="true">https://techinthecar.com/better-than-waze-6-months-with-road-angel-pure-sync/</guid><description>Six months with the Road Angel Pure Sync.</description></item>
+<item><title>BYD Ti7 Review: 7 Seats, 402bhp and a Fridge for £48k</title><link>https://techinthecar.com/byd-ti7-review-7-seats-402bhp-and-a-fridge-for-48k/</link><pubDate>Mon, 07 Dec 2026 16:05:00 +0000</pubDate><guid isPermaLink="true">https://techinthecar.com/byd-ti7-review-7-seats-402bhp-and-a-fridge-for-48k/</guid><description>Seven seats, 402bhp, a built-in fridge and 0-62mph in 4.8 seconds, all for £47,995. The BYD Ti7 costs over £20k less than a Defender 110, so is it the smarter buy?</description></item>
+<item>
+		<title>StayOdds gives luxury hotels one honest score, from your iPhone to CarPlay</title>
+		<link>https://techinthecar.com/stayodds-gives-luxury-hotels-one-honest-score-from-your-iphone-to-carplay/</link>
+					<comments>https://techinthecar.com/stayodds-gives-luxury-hotels-one-honest-score-from-your-iphone-to-carplay/#respond</comments>
+		
+		<dc:creator><![CDATA[oliver]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 17:55:13 +0000</pubDate>
+				<category><![CDATA[Apple]]></category>
+		<category><![CDATA[Apple CarPlay]]></category>
+		<category><![CDATA[Apple Watch]]></category>
+		<category><![CDATA[Folding Phones]]></category>
+		<category><![CDATA[iPhone]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/?p=1246</guid>
+
+					<description><![CDATA[<p>A free app from The Uncharted Itinerary scores over 4,000 luxury hotels by combining guest reviews, critics, awards and filmed stays, with widgets for CarPlay, Apple Watch and the Lock Screen.</p>
+<p>The post <a href="https://techinthecar.com/stayodds-gives-luxury-hotels-one-honest-score-from-your-iphone-to-carplay/">StayOdds gives luxury hotels one honest score, from your iPhone to CarPlay</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">If you&#8217;ve ever booked an expensive hotel, you know how it goes. Tripadvisor says one thing, Google says another, and the award lists have their own favourites. StayOdds, a free app from the UK YouTube channel The Uncharted Itinerary, tries to settle the argument with one number.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/ipad-home-w_780.webp" alt="StayOdds home screen on iPad"/><figcaption class="wp-element-caption">The StayOdds home screen on iPad.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">That number is the StayOdds %, which the team describes as the odds of a great stay. It combines verified guest reviews, published critics, major awards and the team&#8217;s own filmed stays. Tap any score and the app shows how it was worked out. As the team puts it: &#8220;Every score shows its working: what guests say, what critics say, and what we found when we stayed.&#8221;</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/duo-guest-ratings-w_780.webp" alt="StayOdds guest ratings from several review sites for one hotel"/><figcaption class="wp-element-caption">Every rating source behind a hotel&#8217;s score, side by side.</figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">How big it is</h2>
+
+
+
+<p class="wp-block-paragraph">StayOdds scores over 4,000 luxury hotels in 140 countries. More than 15.9 million verified guest reviews sit behind those scores, and the team has filmed 37 of the hotels itself. The app runs in 12 languages and costs nothing, with no paid tier.</p>
+
+
+
+<h2 class="wp-block-heading">Finding and comparing hotels</h2>
+
+
+
+<p class="wp-block-paragraph">You browse on a 3D globe that marks winners from MICHELIN Keys, World&#8217;s 50 Best, LA LISTE and Travel + Leisure. Filters cover brand, price, month and type of stay, so you can narrow the list to overwater villas, safari lodges, ski hotels or ryokans.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/duo-map-kyoto-w_780.webp" alt="StayOdds map of luxury hotels in Kyoto"/><figcaption class="wp-element-caption">The hotel map, zoomed in on Kyoto.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Can&#8217;t choose between two or three hotels? Head to head mode names a winner, explains why, and turns the result into an image card you can share.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/duo-head-to-head-w_780.webp" alt="StayOdds head to head screen comparing hotels on a dual-screen phone"/><figcaption class="wp-element-caption">Head to head picks a winner and gives its reasons.</figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">Planning the whole trip</h2>
+
+
+
+<p class="wp-block-paragraph">The trip planner handles multi-stop journeys, putting hotels, flights, seaplanes and transfers on one map and timeline. It pulls live room prices for your dates and gives the whole trip a score. Fly My Trip plays a 3D flyover of the route, and price-drop alerts tell you when a rate falls for your dates.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/ipad-trip-globe-w_780.webp" alt="StayOdds trip planner showing a multi-stop route on a 3D globe on iPad"/><figcaption class="wp-element-caption">A multi-stop trip on the 3D globe.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Flights appear as routes on the map with boarding-pass cards showing local and home times. On iPhone, a Live Activity tracks the flight on the Lock Screen, in the Dynamic Island and on Apple Watch. Android users will get a live notification instead.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/iphone-live-activity-w_780.webp" alt="StayOdds flight Live Activity on the iPhone Lock Screen"/><figcaption class="wp-element-caption">A flight Live Activity on the Lock Screen.</figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">In the car and on every screen</h2>
+
+
+
+<p class="wp-block-paragraph">Drivers get StayOdds widgets on CarPlay, so a trip can show on the dashboard on the way to the airport. The same widgets work on the Home Screen, the Lock Screen and in StandBy. There&#8217;s also an Apple Watch app with complications, Siri support, and layouts for iPad, Mac and foldables such as the iPhone Duo and Pixel Fold.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/iphone-widgets-w_780.webp" alt="StayOdds Home Screen widgets on iPhone"/><figcaption class="wp-element-caption">StayOdds widgets on the iPhone Home Screen.</figcaption></figure>
+</div>
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/watch-best-near-you-w_780.webp" alt="StayOdds Apple Watch app showing the best hotels nearby"/><figcaption class="wp-element-caption">The best-rated hotels near you, on Apple Watch.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">You can try the Live Activity without booking anything. Demo mode loads a sample Grand Asia &amp; Maldives trip with a demo flight that you can show or hide on the Lock Screen and in the Dynamic Island.</p>
+
+
+
+<h2 class="wp-block-heading">Where the videos come in</h2>
+
+
+
+<p class="wp-block-paragraph">Each filmed hotel links to The Uncharted Itinerary&#8217;s own video review, and the app flags where the team&#8217;s view differs from what guests say. That&#8217;s the gap a single average from one review site never shows.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img data-recalc-dims="1" decoding="async" src="https://techinthecar.com/wp-content/outside/stayodds.com/assets/app-page/framed/duo-hotel-verdict-w_780.webp" alt="StayOdds hotel verdict from a filmed stay"/><figcaption class="wp-element-caption">A hotel verdict from one of the team&#8217;s filmed stays.</figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">Availability</h2>
+
+
+
+<p class="wp-block-paragraph">StayOdds is free now on iPhone, iPad, Mac and Apple Watch from the <a href="https://apps.apple.com/app/id6839838086">App Store</a>. An Android version is coming soon, and the full hotel list is also at <a href="https://stayodds.com/">stayodds.com</a>. The scoring method is published on the <a href="https://stayodds.com/methodology/">methodology page</a>.</p>
+
+
+
+<p class="has-small-font-size wp-block-paragraph">Booking links in StayOdds may earn the developer an affiliate commission.</p>
+<p>The post <a href="https://techinthecar.com/stayodds-gives-luxury-hotels-one-honest-score-from-your-iphone-to-carplay/">StayOdds gives luxury hotels one honest score, from your iPhone to CarPlay</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://techinthecar.com/stayodds-gives-luxury-hotels-one-honest-score-from-your-iphone-to-carplay/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1246</post-id>	</item>
+		<item>
+		<title>XPeng G9L Brings Ultra-Fast Charging and a Cinema Cabin to the UK</title>
+		<link>https://techinthecar.com/xpeng-g9l-the-suv-with-a-cinema-and-a-fridge-inside/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Mon, 16 Nov 2026 10:00:07 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[XPENG]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/xpeng-g9l-the-suv-with-a-cinema-and-a-fridge-inside/</guid>
+
+					<description><![CDATA[<p>Discover the XPeng G9L luxury electric SUV featuring a massive 110 kWh battery, lightning-fast 540 kW DC charging, and a cinema-grade interior.</p>
+<p>The post <a href="https://techinthecar.com/xpeng-g9l-the-suv-with-a-cinema-and-a-fridge-inside/">XPeng G9L Brings Ultra-Fast Charging and a Cinema Cabin to the UK</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">XPeng is making a serious play for the UK luxury electric SUV market with the G9L, packing a staggering 110 kWh battery and mind-bending DC charging speeds. Blending high-end cabin tech with practical six and seven-seater layouts, this tech-laden flagship wants to rewrite the EV playbook.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/rz_8vC-X_hE?rel=0" title="XPeng G9L Brings Ultra-Fast Charging and a Cinema Cabin to the UK" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Massive 110 kWh battery delivers an estimated 320 miles of WLTP range.</li><li>Blistering 540 kW DC fast charging capabilities zap from 10 to 80 percent in under 15 minutes.</li><li>Versatile interior configurations available in both 6-seater and 7-seater layouts.</li><li>Expected UK starting price sits around £64,000 for this luxury tech showcase.</li></ul></div>
+
+<h2 class="wp-block-heading">Power and Charging Speeds That Defy Convention</h2>
+
+<p class="wp-block-paragraph">When it comes to EV road-tripping, charging anxiety is usually the ultimate killjoy, but XPeng is attempting to obliterate that narrative with the G9L. Armed with a massive 110 kWh battery pack, the SUV targets an impressive WLTP range of roughly 320 miles on a single charge. That is plenty of juice for cross-country jaunts without constantly staring at the state-of-charge readout.</p>
+
+<p class="wp-block-paragraph">Where things get genuinely futuristic, however, is the charging architecture. The G9L supports DC fast charging up to a ridiculous 540 kW. In ideal conditions, plugging into a high-output ultra-rapid charger means you can rocket from 10 to 80 percent in under 15 minutes. It is the kind of hardware upgrade that fundamentally changes how you live with an electric vehicle on long journeys.</p>
+
+<h2 class="wp-block-heading">Cabin Tech and Interior Versatility</h2>
+
+<p class="wp-block-paragraph">Stepping inside the XPeng G9L reveals an interior engineered heavily around passenger comfort and high-end entertainment. Designed with flexible 6-seater and 7-seater configurations, the cabin easily adapts whether you are hauling family gear or treating passengers to a mobile lounge experience. XPeng has leaned hard into digital integration, wrapping the dashboard in crisp displays and intuitive software.</p>
+
+<p class="wp-block-paragraph">Of course, the head-turning party tricks include the specialized interior amenities—such as built-in refrigeration and cinema-style presentation—that elevate it beyond a standard commuter SUV. At an estimated UK starting price of around £64,000, XPeng is undercutting established legacy luxury brands while packing an arguably heavier punch in raw technological specifications.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.8 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Groundbreaking ultra-fast DC charging speeds up to 540 kW</li><li>Spacious cabin tech with flexible 6 and 7-seat options</li><li>Competitive entry pricing for a luxury EV starting around £64,000</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Large battery footprint adds considerable weight to the vehicle</li><li>Public charging infrastructure needs to catch up to the car&#039;s 540 kW max capacity</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The XPeng G9L is a compelling statement of intent from the Chinese automaker, combining blindingly fast charging tech with a genuinely usable family footprint for the UK market.</p><p>The post <a href="https://techinthecar.com/xpeng-g9l-the-suv-with-a-cinema-and-a-fridge-inside/">XPeng G9L Brings Ultra-Fast Charging and a Cinema Cabin to the UK</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1200</post-id>	</item>
+		<item>
+		<title>Why Everyone Is Wrong About the New Fiat 600 Hybrid Sport</title>
+		<link>https://techinthecar.com/why-everyone-is-wrong-about-the-new-fiat-600/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Mon, 09 Nov 2026 10:00:23 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Fiat]]></category>
+		<category><![CDATA[Hybrids & Performance]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/why-everyone-is-wrong-about-the-new-fiat-600/</guid>
+
+					<description><![CDATA[<p>We test the 2026 Fiat 600 Hybrid Sport: a £28,995 mild-hybrid B-SUV promising stealthy styling, 58.9 mpg, and pure EV city creeping.</p>
+<p>The post <a href="https://techinthecar.com/why-everyone-is-wrong-about-the-new-fiat-600/">Why Everyone Is Wrong About the New Fiat 600 Hybrid Sport</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Forget the cheerful chrome and predictable palette of traditional city crossovers. The new 2026 Fiat 600 Hybrid Sport leans into a stealthy, dark-themed persona, pairing a 145hp mild-hybrid setup with a clever eDCT gearbox to challenge the B-SUV establishment.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/7VvOJt4IpKA?rel=0" title="Why Everyone Is Wrong About the New Fiat 600 Hybrid Sport" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>The Fiat 600 Hybrid Sport starts at £28,995 for the top-tier trim.</li><li>Powered by a 145hp 1.2-litre mild-hybrid engine paired with a 6-speed eDCT automatic.</li><li>Claims an impressive 58.9 mpg WLTP combined fuel economy.</li><li>Capable of silent, pure EV creeping in heavy urban traffic.</li></ul></div>
+
+<h2 class="wp-block-heading">Stealth Styling Meets Mild-Hybrid Tech</h2>
+
+<p class="wp-block-paragraph">The B-SUV segment is notoriously crowded with predictable, utilitarian boxes, but Fiat is shaking things up. The 2026 Fiat 600 Hybrid Sport introduces an aggressive anti-chrome aesthetic, swapping brightwork for darkened exterior cues and a moody, purposeful cockpit. It gives the compact crossover a distinct attitude that stands out in the supermarket car park.</p>
+
+<p class="wp-block-paragraph">Under the skin, this top-tier trim relies on a 145hp 1.2-litre mild-hybrid powertrain mated to a 6-speed eDCT automatic gearbox. Unlike traditional setups that merely assist the engine, this configuration lets the vehicle creep along in pure electric silence during stop-start city commutes, bridging the gap between ICE practicality and EV efficiency.</p>
+
+<h2 class="wp-block-heading">Real-World Efficiency and Value</h2>
+
+<p class="wp-block-paragraph">For buyers weighing up their options between internal combustion and going fully electric, the Hybrid Sport makes a compelling financial case. Claiming a stellar 58.9 mpg on the WLTP combined cycle, it is built to slash fuel stops without demanding the heavy infrastructure reliance of a pure battery-electric vehicle.</p>
+
+<p class="wp-block-paragraph">Priced at £28,995, the flagship trim isn&#039;t bargain-basement territory, but it packs enough equipment, character, and efficiency to rival segment heavyweights. Whether it ultimately steals sales from its sibling, the fully electric 600e, depends on how much you value the convenience of petrol paired with clever hybrid assistance.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.1 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Striking anti-chrome stealth styling and dark cockpit</li><li>Excellent fuel efficiency with 58.9 mpg WLTP</li><li>Clever mild-hybrid system allows silent EV crawling in traffic</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Steep top-tier price point at nearly £29,000</li><li>Mild-hybrid performance won&#039;t match the fully electric 600e off the line</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The Fiat 600 Hybrid Sport proves that sensible city SUVs don&#039;t have to be boring, blending sharp anti-chrome styling with impressive 58.9 mpg efficiency.</p><p>The post <a href="https://techinthecar.com/why-everyone-is-wrong-about-the-new-fiat-600/">Why Everyone Is Wrong About the New Fiat 600 Hybrid Sport</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1202</post-id>	</item>
+		<item>
+		<title>The Petrol Fiat 500 Hybrid Is Back With a Manual Gearbox</title>
+		<link>https://techinthecar.com/fiat-500-hybrid-the-manual-hybrid-we-needed/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sun, 18 Oct 2026 09:00:20 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Fiat]]></category>
+		<category><![CDATA[Hybrids & Performance]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/fiat-500-hybrid-the-manual-hybrid-we-needed/</guid>
+
+					<description><![CDATA[<p>Fiat brings back the petrol city car with the new 500 Hybrid, pairing a 1.0L engine and a 6-speed manual gearbox starting from around £18,000.</p>
+<p>The post <a href="https://techinthecar.com/fiat-500-hybrid-the-manual-hybrid-we-needed/">The Petrol Fiat 500 Hybrid Is Back With a Manual Gearbox</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Fiat is listening to drivers who missed three pedals by introducing the all-new Fiat 500 Hybrid. Combining iconic Italian city-car style with a rare 6-speed manual transmission, this mild-hybrid brings back internal combustion to the popular lineup.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/8vET2_5LjwE?rel=0" title="The Petrol Fiat 500 Hybrid Is Back With a Manual Gearbox" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Features a 1.0-litre 3-cylinder mild-hybrid powertrain with torque-fill assist.</li><li>Comes equipped with a rare 6-speed manual transmission for engaged driving.</li><li>Available in Icon and La Prima trims, including a Cabriolet convertible roof option.</li><li>Starts from an accessible price point of around £18,000.</li></ul></div>
+
+<h2 class="wp-block-heading">The Return of the Manual Petrol 500</h2>
+
+<p class="wp-block-paragraph">After heavily pushing the all-electric 500, Fiat realised there is still a massive appetite for traditional internal combustion paired with a manual gearbox. The new Fiat 500 Hybrid bridges that gap, offering drivers the tactile engagement they have been craving in a small package.</p>
+
+<p class="wp-block-paragraph">Under the bonnet sits a 1.0-litre 3-cylinder mild-hybrid engine designed to provide helpful torque-fill off the line. It mates exclusively with a 6-speed manual transmission, giving city drivers total control over the power delivery.</p>
+
+<h2 class="wp-block-heading">Trims, Tech, and Practicality</h2>
+
+<p class="wp-block-paragraph">Buyers can choose between the Icon and La Prima trim levels, with the latter offering a more premium finish. For open-air enthusiasts, the Cabriolet convertible roof option brings a bit of Riviera flair to the daily commute.</p>
+
+<p class="wp-block-paragraph">Inside, you get modern cabin tech and straightforward infotainment, alongside the expected tight rear passenger quarters and compact boot space that define the city-car segment. Out on tight country lanes, the mild-hybrid system assists the petrol engine just enough to keep things nimble and entertaining.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">7.8 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Welcome return of a manual gearbox and petrol engine option</li><li>Charming Italian city-car styling remains intact</li><li>Competitive entry price around £18,000</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Mild-hybrid system offers modest power gains</li><li>Tight rear passenger space typical of city cars</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">If you want iconic Italian style, three pedals, and an affordable price tag around £18,000, the Fiat 500 Hybrid proves that the petrol city car still has plenty of life left.</p><p>The post <a href="https://techinthecar.com/fiat-500-hybrid-the-manual-hybrid-we-needed/">The Petrol Fiat 500 Hybrid Is Back With a Manual Gearbox</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1204</post-id>	</item>
+		<item>
+		<title>CUPRA Raval Infotainment Guide: Inside the Brand&#8217;s New UI</title>
+		<link>https://techinthecar.com/cupra-raval-full-infotainment-guide/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sat, 26 Sep 2026 17:19:29 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[CUPRA]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Infotainment Guides]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/cupra-raval-full-infotainment-guide/</guid>
+
+					<description><![CDATA[<p>Explore the CUPRA Raval's infotainment system, smart climate controls, and EV charging management in our in-depth digital cockpit walkthrough.</p>
+<p>The post <a href="https://techinthecar.com/cupra-raval-full-infotainment-guide/">CUPRA Raval Infotainment Guide: Inside the Brand&#8217;s New UI</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">CUPRA is pushing its aggressive design language into the digital realm with the all-new Raval. We dive deep into its software suite to see if the UI matches the hot-hatch styling.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/ygrjdHocM0o?rel=0" title="CUPRA Raval Infotainment Guide: Inside the Brand&#039;s New UI" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Full walkthrough of the CUPRA Raval digital cockpit and main interface</li><li>Deep dive into smart climate controls, Air Care, and pre-conditioning</li><li>Hands-on look at home screen customization and app shortcuts</li><li>Overview of EV charging management and driver assistance systems</li></ul></div>
+
+<h2 class="wp-block-heading">Navigating the Digital Cockpit</h2>
+
+<p class="wp-block-paragraph">The CUPRA Raval arrives with a high-impact digital interface designed to grab your attention the second you drop into the driver&#039;s seat. CUPRA has overhauled its software layout to make the primary home screen far more flexible, allowing drivers to pin favorite widgets and app shortcuts for instant access.</p>
+
+<p class="wp-block-paragraph">Menus snap open with minimal latency, moving away from the sluggish software of older VAG group architectures. Whether you are toggling driver assistance systems or adjusting ambient lighting profiles, the layout keeps crucial functions within a couple of taps.</p>
+
+<h2 class="wp-block-heading">Smart Climate, EV Charging, and Air Care</h2>
+
+<p class="wp-block-paragraph">Managing an electric vehicle&#039;s energy footprint requires intelligent software, and the Raval delivers with a dedicated EV charging management hub. Drivers can easily map out charging stops, monitor battery thermal conditioning, and schedule pre-conditioning routines directly from the main display.</p>
+
+<p class="wp-block-paragraph">Cabin comfort is equally well-considered thanks to smart climate controls integrated with CUPRA&#039;s Air Care system. The interface makes it simple to purify cabin air, cycle through automated ventilation presets, and dial in the perfect temperature before you even step outside.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.2 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Highly customizable home screen with accessible app shortcuts</li><li>Comprehensive EV charging management tools</li><li>Advanced smart climate controls featuring Air Care</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Steep learning curve for navigating deep menu structures</li><li>Heavy reliance on touchscreen inputs for core climate features</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The CUPRA Raval proves that the brand&#039;s electric future isn&#039;t just about sharp exterior styling—it&#039;s backed by a genuinely capable, feature-rich digital ecosystem.</p><p>The post <a href="https://techinthecar.com/cupra-raval-full-infotainment-guide/">CUPRA Raval Infotainment Guide: Inside the Brand&#8217;s New UI</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1206</post-id>	</item>
+		<item>
+		<title>MG IM6 &#038; IM5 Infotainment Guide: Alibaba-Powered UI Tested</title>
+		<link>https://techinthecar.com/mg-im6-im5-full-infotainment-guide/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sat, 19 Sep 2026 16:54:10 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Infotainment Guides]]></category>
+		<category><![CDATA[MG]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/mg-im6-im5-full-infotainment-guide/</guid>
+
+					<description><![CDATA[<p>Dive into the MG IM6 and IM5 infotainment guide. We test the IMOS software, 26.3-inch screens, 800V charging, and Alibaba-backed tech.</p>
+<p>The post <a href="https://techinthecar.com/mg-im6-im5-full-infotainment-guide/">MG IM6 &#038; IM5 Infotainment Guide: Alibaba-Powered UI Tested</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">What happens when automotive giant SAIC teams up with tech titan Alibaba? You get the MG IM6 and IM5, a duo of high-tech electric vehicles boasting futuristic software and massive dual-screen layouts that completely redefine the cabin experience.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/LNM5vg16zSE?rel=0" title="MG IM6 &amp; IM5 Infotainment Guide: Alibaba-Powered UI Tested" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Powered by an advanced software ecosystem developed with Alibaba.</li><li>Features a sprawling 26.3-inch primary display paired with a 10.5-inch lower screen.</li><li>Built on an 800V architecture enabling 10-80% fast charging in roughly 17 minutes.</li><li>Packs a massive 100 kWh battery delivering up to 388 miles of WLTP range.</li></ul></div>
+
+<h2 class="wp-block-heading">Inside the Alibaba-Powered Infotainment Ecosystem</h2>
+
+<p class="wp-block-paragraph">Step inside the cabin of the MG IM6 or its sibling the IM5, and you are immediately greeted by a futuristic digital real estate setup. The headline act is a massive 26.3-inch main display working in tandem with a 10.5-inch secondary touchscreen running the proprietary IMOS operating system. Because this software is built in collaboration with Alibaba, the UI feels less like a traditional car interface and more like a high-end smart device.</p>
+
+<p class="wp-block-paragraph">Menus are fluid, graphics are crisp, and the system handles everything from climate control to advanced driver assists with zero lag. We also put the unique &#039;Rainy Night Mode&#039; through its paces, which leverages external cameras to project real-time visibility enhancements onto the massive screen when weather conditions turn sour.</p>
+
+<h2 class="wp-block-heading">Electric Architecture and Real-World Range</h2>
+
+<p class="wp-block-paragraph">Beneath the striking exterior skin lies serious hardware designed to banish range anxiety. The IM6 packs a substantial 100 kWh battery pack capable of pushing up to 388 miles of WLTP range on a single charge. Whether you are daily commuting or embarking on a cross-country road trip, the battery capacity provides genuine peace of mind.</p>
+
+<p class="wp-block-paragraph">When it is finally time to plug in, the vehicle&#039;s 800V electrical architecture truly shines. Supporting ultra-fast charging up to 350 kW, you can blast from 10 to 80 percent state of charge in approximately 17 minutes. It is a rapid turnaround that makes long-distance EV travel genuinely seamless.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.7 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Stunning dual-screen layout running responsive IMOS software</li><li>Blazing-fast 800V charging speeds up to 350 kW</li><li>Impressive 388-mile WLTP range from the 100 kWh pack</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Steep learning curve for the deep Alibaba-integrated UI</li><li>Heavy reliance on touchscreen controls for cabin functions</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The MG IM6 and IM5 prove that traditional automakers collaborating with tech giants can yield genuinely exciting cabin tech. With blistering 800V charging speeds, massive range, and an Alibaba-backed UI that pushes boundaries, these EVs are ready to shake up the market.</p><p>The post <a href="https://techinthecar.com/mg-im6-im5-full-infotainment-guide/">MG IM6 &#038; IM5 Infotainment Guide: Alibaba-Powered UI Tested</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1208</post-id>	</item>
+		<item>
+		<title>MG IM6 Tested: Alibaba AI Tech Meets 800V EV Power</title>
+		<link>https://techinthecar.com/mg-im6-tested-alibaba-ai-tech-meets-800v-ev-power/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Mon, 14 Sep 2026 17:07:50 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Infotainment Guides]]></category>
+		<category><![CDATA[MG]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/mg-im6-tested-alibaba-ai-tech-meets-800v-ev-power/</guid>
+
+					<description><![CDATA[<p>We put the tech-heavy MG IM6 to the test on UK roads. Featuring a massive 26.3-inch AliOS display, AI camera modes, and 388 miles of range.</p>
+<p>The post <a href="https://techinthecar.com/mg-im6-tested-alibaba-ai-tech-meets-800v-ev-power/">MG IM6 Tested: Alibaba AI Tech Meets 800V EV Power</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">When automotive giant SAIC teams up with tech titan Alibaba, the result is the MG IM6—an electric SUV overflowing with next-gen software, 800V charging, and AI-driven safety features. We hit UK roads to find out if this tech-heavy crossover is a genuine threat to the Tesla Model Y.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/dyEtdta1QLE?rel=0" title="MG IM6 Tested: Alibaba AI Tech Meets 800V EV Power" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Powered by an Alibaba custom OS spread across a massive 26.3-inch display.</li><li>Features an impressive 100 kWh battery delivering a 388-mile WLTP range.</li><li>Equipped with advanced AI features like &#039;Rainy Night Mode&#039; for enhanced visibility.</li><li>Competitively priced starting at £47,995 with rapid 800V charging architecture.</li></ul></div>
+
+<h2 class="wp-block-heading">Alibaba Software &amp; Cabin Tech</h2>
+
+<p class="wp-block-paragraph">Step inside the MG IM6 and you are immediately greeted by a sprawling 26.3-inch display running Alibaba&#039;s custom AliOS. The cabin ditches physical clutter in favour of seamless digital integration, offering deep smartphone-like customisation, ambient lighting synchronization, and an astonishing array of connected features.</p>
+
+<p class="wp-block-paragraph">Perhaps the most striking software inclusion is &#039;Rainy Night Mode&#039;. Utilising the car&#039;s exterior AI cameras, this system projects real-time, enhanced views onto the massive screen to help drivers navigate severe weather and tricky blind spots when visibility plummets.</p>
+
+<h2 class="wp-block-heading">Performance, Range &amp; 800V Architecture</h2>
+
+<p class="wp-block-paragraph">Underneath its sleek, Aston Martin-esque silhouette lies a robust 100 kWh battery pack capable of pushing out a stellar 388-mile WLTP range. Thanks to its 800V electrical architecture, pit stops on long motorway journeys are impressively brief, letting you plug into rapid chargers and get back on the move without a lengthy wait.</p>
+
+<p class="wp-block-paragraph">Out on the tarmac, the VBOX testing proves the IM6 packs serious pace when you drop the hammer. Paired with adaptive air suspension, it irons out potholes with effortless grace while keeping body roll impressively in check through demanding British bends.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.8 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Stunning 388-mile WLTP range and ultra-fast 800V charging capabilities</li><li>Clever AI &#039;Rainy Night Mode&#039; dramatically improves bad-weather visibility</li><li>Plush air suspension delivers a supremely comfortable, composed ride quality</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Software-heavy interface has a steep learning curve for traditional drivers</li><li>Brand identity transition from IM Motors to MG might confuse buyers</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The MG IM6 proves that Silicon Valley-style software development combined with heavy-hitting EV hardware is a potent recipe. With a 388-mile range, lightning-fast 800V charging, and genuinely useful AI tech features at a £47,995 starting price, established EV makers have serious competition on their hands.</p><p>The post <a href="https://techinthecar.com/mg-im6-tested-alibaba-ai-tech-meets-800v-ev-power/">MG IM6 Tested: Alibaba AI Tech Meets 800V EV Power</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1218</post-id>	</item>
+		<item>
+		<title>2026 Leapmotor B05: TikTok, Arcade Power &#038; 17-Min Charging</title>
+		<link>https://techinthecar.com/2026-leapmotor-b05-tiktok-arcade-power-17-min-charging/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sat, 22 Aug 2026 10:30:08 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Infotainment Guides]]></category>
+		<category><![CDATA[Leapmotor]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/2026-leapmotor-b05-tiktok-arcade-power-17-min-charging/</guid>
+
+					<description><![CDATA[<p>Discover the 2026 Leapmotor B05 EV. Featuring a 14.6-inch display with TikTok, 300-mile range, 17-minute charging, and vehicle-to-load arcade power.</p>
+<p>The post <a href="https://techinthecar.com/2026-leapmotor-b05-tiktok-arcade-power-17-min-charging/">2026 Leapmotor B05: TikTok, Arcade Power &#038; 17-Min Charging</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Leapmotor is shaking up the EV space once again with the B05, a tech-heavy hatchback designed to capture the digital-native crowd. Packing everything from built-in TikTok integration to vehicle-to-load tech capable of running an entire arcade machine, this newcomer means business.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/0ATpowzr-uI?rel=0" title="2026 Leapmotor B05: TikTok, Arcade Power &amp; 17-Min Charging" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Features a massive 14.6-inch central display with built-in TikTok integration.</li><li>Delivers an impressive 300-mile driving range on a single charge.</li><li>Supports lightning-fast charging from flat, taking just 17 minutes.</li><li>Includes vehicle-to-load (V2L) capabilities powerful enough to run an arcade machine.</li></ul></div>
+
+<h2 class="wp-block-heading">Design Meets Digital: Inside the B05 Cabin</h2>
+
+<p class="wp-block-paragraph">Stepping inside the 2026 Leapmotor B05 reveals an interior hyper-focused on modern digital lifestyles. The centrepiece is a sprawling 14.6-inch infotainment display that ditches traditional button clutter in favour of seamless, tablet-like interaction. Crucially, Leapmotor has baked native TikTok integration right into the OS, allowing users to scroll through social media feeds directly from the dash when parked.</p>
+
+<p class="wp-block-paragraph">Beyond the flashy software, the cabin prioritises everyday usability. Rear seat passengers benefit from generous legroom and an expansive panoramic roof that floods the interior with natural light. Meanwhile, the exterior sports a sharp, contemporary aesthetic complete with an active aero grille to optimize aerodynamic efficiency at motorway speeds.</p>
+
+<h2 class="wp-block-heading">Charging Speeds, Range, and Arcade-Ready Power</h2>
+
+<p class="wp-block-paragraph">Range anxiety takes a back seat thanks to the B05&#039;s robust 300-mile battery architecture. When you do eventually need to plug in, the vehicle supports ultra-rapid DC replenishment that can rocket the battery pack back up in a mere 17 minutes, making road-trip pit stops remarkably painless.</p>
+
+<p class="wp-block-paragraph">Perhaps the most eccentric party trick, however, is the vehicle-to-load (V2L) system. Demonstrated live at the launch event, the B05&#039;s high-voltage discharge capability easily pumped enough juice to power an entire standalone arcade machine straight from the car. It is a brilliant showcase of bidirectional hardware that doubles the EV up as a massive mobile power bank.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.8 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Blisteringly fast 17-minute charging speeds</li><li>Extensive tech lineup featuring built-in TikTok on a 14.6-inch screen</li><li>Practical 300-mile range for everyday usability and road trips</li><li>Unique vehicle-to-load (V2L) functionality</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Heavy reliance on touchscreen UI for cabin controls</li><li>Niche software features like TikTok may not appeal to all buyers</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The 2026 Leapmotor B05 proves that affordable electric hatchbacks don&#039;t have to skimp on futuristic features. With its blazing-fast charging, solid 300-mile range, and genuinely fun tech additions like V2L arcade power and native TikTok, it&#039;s a serious disruptor in the EV market.</p><p>The post <a href="https://techinthecar.com/2026-leapmotor-b05-tiktok-arcade-power-17-min-charging/">2026 Leapmotor B05: TikTok, Arcade Power &#038; 17-Min Charging</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1220</post-id>	</item>
+		<item>
+		<title>XPeng L03 First Look: Ferrari Style Meets 2,250 TOPS of AI Power</title>
+		<link>https://techinthecar.com/xpeng-l03-first-look-ferrari-style-meets-2250-tops-of-ai-power/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sun, 02 Aug 2026 16:31:52 +0000</pubDate>
+				<category><![CDATA[Car Reviews]]></category>
+		<category><![CDATA[Electric Cars]]></category>
+		<category><![CDATA[Infotainment Guides]]></category>
+		<category><![CDATA[XPENG]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/xpeng-l03-first-look-ferrari-style-meets-2250-tops-of-ai-power/</guid>
+
+					<description><![CDATA[<p>Discover the new XPeng L03, a tech-packed EV styled by a former Ferrari designer featuring 2,250 TOPS of AI computing and Google built-in.</p>
+<p>The post <a href="https://techinthecar.com/xpeng-l03-first-look-ferrari-style-meets-2250-tops-of-ai-power/">XPeng L03 First Look: Ferrari Style Meets 2,250 TOPS of AI Power</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Styled by former Ferrari designer JuanMa Lopez and packing a staggering 2,250 TOPS of AI computing power, the new XPeng L03 is landing in Europe with serious intent. It blends supercar aesthetics with next-gen cabin tech to challenge the established EV order.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/C5hwpeJeEWg?rel=0" title="XPeng L03 First Look: Ferrari Style Meets 2,250 TOPS of AI Power" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>Exterior design penned by former Ferrari Chief Designer JuanMa Lopez</li><li>Packs 2,250 TOPS of computing power for advanced autonomous driving (VLA)</li><li>Offers a range extender option pushing total range past 1,000km</li><li>Features a massive 15.6-inch display running XOS 6 with Google built-in</li></ul></div>
+
+<h2 class="wp-block-heading">Supercar Pedigree and Exterior Aero</h2>
+
+<p class="wp-block-paragraph">The XPeng L03 makes an immediate visual statement, largely thanks to its pedigree. Penned by JuanMa Lopez—previously Chief Designer at Ferrari—the car channels aggressive supercar lines into an accessible EV package. Starship-inspired lighting elements and carefully sculpted aero tunnels help marry high-end Italian flair with aerodynamic efficiency.</p>
+
+<p class="wp-block-paragraph">Beyond just looking fast, the practical packaging hasn&#039;t been forgotten. The L03 features a useful frunk alongside a spacious boot, ensuring that the dramatic exterior profile doesn&#039;t compromise day-to-day usability for European buyers.</p>
+
+<h2 class="wp-block-heading">Next-Gen AI and Infotainment</h2>
+
+<p class="wp-block-paragraph">Under the skin, the L03 is an absolute computing powerhouse. It boasts a massive 2,250 TOPS of computing muscle dedicated to autonomous driving features and Vision-Language-Action (VLA) systems. It&#039;s a hardware suite that clearly signals XPeng&#039;s ambition to lead the autonomous tech race.</p>
+
+<p class="wp-block-paragraph">Inside the cabin, the tech narrative continues with a sprawling 15.6-inch central display running XOS 6. With Google built-in, navigation via Google Maps is seamless, while built-in action camera mounts and active noise cancellation cater directly to modern tech-savvy drivers.</p>
+
+<h2 class="wp-block-heading">Range, Charging, and Cloud Comfort</h2>
+
+<p class="wp-block-paragraph">Range anxiety is aggressively tackled here. Alongside standard pure-electric battery setups featuring rapid charging and Vehicle-to-Load (V2L) capabilities, XPeng is offering a range extender option capable of pushing total driving distance beyond the 1,000km mark.</p>
+
+<p class="wp-block-paragraph">Comfort hasn&#039;t taken a backseat to technology, either. The cabin features 14-way adjustable massage &#039;cloud seats&#039; designed to rival the plush offerings found in traditional German luxury flagships, making long-distance cruising an effortless affair.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2><span class="titc-score-badge">8.8 / 10</span></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Striking supercar-inspired exterior aero and starship lighting</li><li>Luxurious 14-way massage &#039;cloud seats&#039; rivaling German luxury cars</li><li>Blistering AI computing power and integrated Google Maps UX</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Design aspirations might draw heavy comparisons to upcoming Italian EVs</li><li>Real-world European pricing and final spec availability remain to be seen</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">The XPeng L03 proves that Chinese EV makers are no longer just competing on price—they are bringing genuine supercar styling, world-class AI computing, and clever cabin tech straight to Europe&#039;s doorstep.</p><p>The post <a href="https://techinthecar.com/xpeng-l03-first-look-ferrari-style-meets-2250-tops-of-ai-power/">XPeng L03 First Look: Ferrari Style Meets 2,250 TOPS of AI Power</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1222</post-id>	</item>
+		<item>
+		<title>MG&#8217;s Hybrid Overhaul: Solidcore Tech &#038; Smartphone Keys</title>
+		<link>https://techinthecar.com/mgs-hybrid-overhaul-solidcore-tech-smartphone-keys/</link>
+		
+		<dc:creator><![CDATA[Oliver]]></dc:creator>
+		<pubDate>Sat, 11 Jul 2026 19:57:00 +0000</pubDate>
+				<category><![CDATA[Car Tech & AI]]></category>
+		<category><![CDATA[Hybrids & Performance]]></category>
+		<category><![CDATA[MG]]></category>
+		<category><![CDATA[YouTube]]></category>
+		<guid isPermaLink="false">https://techinthecar.com/mgs-hybrid-overhaul-solidcore-tech-smartphone-keys/</guid>
+
+					<description><![CDATA[<p>MG Tech Day reveals groundbreaking Solidcore plug-in hybrids, 43% thermal efficiency, smartphone keys, and advanced One Touch iAD parking tech.</p>
+<p>The post <a href="https://techinthecar.com/mgs-hybrid-overhaul-solidcore-tech-smartphone-keys/">MG&#8217;s Hybrid Overhaul: Solidcore Tech &#038; Smartphone Keys</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">MG is rewriting the hybrid playbook by combining its cutting-edge Solidcore battery hardware with serious software smarts. From smartphone keys to 100-metre memory parking, Tech in the Car&#039;s Oliver breaks down the massive updates from MG Tech Day 2.</p>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:24px 0;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/dq8yQO89ToU?rel=0" title="MG&#039;s Hybrid Overhaul: Solidcore Tech &amp; Smartphone Keys" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<div class="titc-summary-box"><h2>Key Takeaways</h2><ul><li>MG pairs its Solidcore battery with a new Plug-in Hybrid+ system.</li><li>New engines boast an incredible 43% thermal efficiency.</li><li>One Touch iAD allows remote parking and a 100-metre reverse memory.</li><li>Future rollouts include Highway NOA by 2027 and Level 4 ambitions.</li></ul></div>
+
+<h2 class="wp-block-heading">The Software and Powertrain Shift</h2>
+
+<p class="wp-block-paragraph">While MG&#039;s Solidcore battery hardware previously stole headlines, Tech Day 2 proved that the software ecosystem is just as vital. MG is shifting aggressively toward a seamless digital experience, turning your daily smartphone straight into your primary car key. It is a slick integration that removes friction, though it raises the usual cybersecurity and reliability questions.</p>
+
+<p class="wp-block-paragraph">Beneath the digital interface lies serious mechanical engineering. The brand&#039;s new Plug-in Hybrid+ system is anchored by engines boasting a staggering 43% thermal efficiency. It is a clear signal that MG isn&#039;t just chasing software trends; they are wringing every last drop of efficiency out of internal combustion to bridge the gap into the electric era.</p>
+
+<h2 class="wp-block-heading">Autonomous Maneuvers and Future Concepts</h2>
+
+<p class="wp-block-paragraph">Parking will never be the same if MG&#039;s One Touch iAD tech catches on. The system lets you pilot the SUV from outside the vehicle using an app, featuring a brilliant reverse function that automatically retraces your exact path for up to 100 metres. Looking further ahead, MG is scaling up its data collection to prep for Highway NOA rollouts by 2027, with longer-term glances at urban autopilot and Level 4 robotaxi development.</p>
+
+<p class="wp-block-paragraph">To cap it all off, MG rolled out the striking MG Go and MG Cyber concept cars. Acting as spiritual successors to classic British design, these concepts hint at a bold aesthetic future—with the Go potentially positioning itself as a fierce new rival in the compact space. MG is evolving fast, and legacy automakers should be watching closely.</p>
+
+<div class="titc-scorecard"><div class="titc-scorecard-head"><h2 class="titc-scorecard-title">Tech in the Car Scorecard</h2></div><div class="titc-scorecard-cols"><div class="titc-good"><h3>The Good</h3><ul><li>Mind-blowing 43% engine thermal efficiency</li><li>Innovative 100-metre reverse memory parking via app</li><li>Exciting new MG Go and MG Cyber concept designs</li><li>Aggressive roadmap toward Highway NOA and autonomous tech</li></ul></div><div class="titc-bad"><h3>The Bad</h3><ul><li>Questions remain over real-world reliability of smartphone-as-key tech</li><li>Autonomous timelines stretch out toward 2027 and beyond</li></ul></div></div></div>
+
+<h2 class="wp-block-heading">The Verdict</h2>
+
+<p class="wp-block-paragraph">MG is proving it can innovate on both sides of the digital-mechanical divide, blending ultra-efficient hybrids with clever autonomous parking and striking concepts.</p><p>The post <a href="https://techinthecar.com/mgs-hybrid-overhaul-solidcore-tech-smartphone-keys/">MG&#8217;s Hybrid Overhaul: Solidcore Tech &#038; Smartphone Keys</a> appeared first on <a href="https://techinthecar.com">Tech in the Car</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1224</post-id>	</item>
+	</channel>
+</rss>
