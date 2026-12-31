@@ -63,6 +63,10 @@ def pips(n):
     at={1:[(12,12)],2:[(7,7),(17,17)],3:[(6.5,6.5),(12,12),(17.5,17.5)],5:[(6.5,6.5),(17.5,6.5),(12,12),(6.5,17.5),(17.5,17.5)]}[n]
     return '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#fff"/>'+''.join(f'<circle cx="{x}" cy="{y}" r="2.3" fill="currentColor"/>' for x,y in at)+'</svg>'
 FIRST=7 if T else 6   # the newest stories already on the home page; /page/2/ carries on from there
+def mark(k,n,u): return f'<a href="{u}"'+(' target="_blank" rel="noopener"' if u!='/' else '')+f'><img src="/assets/apps/{k}.webp" width="56" height="56" alt=""><b>{n}</b></a>'
+def family():
+    c=mark('tech-in-the-car','Tech in the Car','/' if T else 'https://techinthecar.com/'); i=mark('uncharted','The Uncharted Itinerary','https://uncharteditinerary.com/')
+    return f'<section class="family" aria-label="Who we are"><p>'+('Partners in cars and travel' if T else 'Gazedice is from')+f'</p><div>{c if T else i}<span aria-hidden="true">{"&times;" if T else "+"}</span>{i if T else c}</div></section>'
 def home(posts):
     used={p['url'] for p in posts[:FIRST]}
     def pick(cats,n=3):
@@ -70,7 +74,7 @@ def home(posts):
     if T:
         n={m:sum(m in p['cats'] for p in posts) for m in MAKES}; top=sorted(sorted(MAKES,key=lambda m:-n[m])[:21],key=lambda m:C['categories'].get(m,m).lower())
         plates=''.join(f'<a href="/category/{m}/">{E(C["categories"][m])}</a>' for m in top if n[m] and m in C['categories'])
-        x='<h1 class="sr">Tech in the Car: car tech, CarPlay and electric car reviews</h1>'+lead(posts[0])+shelf('Latest','/page/2/',posts[1:FIRST])+row()
+        x='<h1 class="sr">Tech in the Car: car tech, CarPlay and electric car reviews</h1>'+lead(posts[0])+family()+shelf('Latest','/page/2/',posts[1:FIRST])+row()
         x+=f'<section class="shelf plates"><div class="head"><h2>Find your car</h2></div><nav aria-label="Car makes">{plates}</nav></section>'
         x+=shelf('Infotainment guides','/category/infotainment-guides/',pick(['infotainment-guides']))+shelf('Electric cars','/category/electric-cars/',pick(['electric-cars']))
         x+='<section class="promo"><h2>Free guide to car technology</h2><p>CarPlay, Android Auto, charging and screens, explained.</p><a class="btn" href="/ebook/">Get the free eBook</a></section>'
@@ -78,7 +82,7 @@ def home(posts):
     side=''.join(card(p) for p in posts[1:3])
     x='<h1 class="sr">Gazedice: the coolest tech, cars and travel</h1><div class="front">'+lead(posts[0])+f'<div class="side">{side}</div></div>'
     tile=lambda c,n,t,u: f'<a class="tile {c}" href="{u}">{pips(n)}<b>{t}</b></a>'
-    x+='<nav class="dice" aria-label="Pick a subject">'+tile('cars',1,'Cars','/category/cars-tech/')+tile('travel',2,'Travel','/category/travel-hotels/')+tile('tech',3,'Tech','/category/android/')+f'<button class="tile roll" type="button" data-roll>{pips(5)}<b>Roll the dice</b></button></nav>'
+    x+='<nav class="dice" aria-label="Pick a subject">'+tile('cars',1,'Cars','/category/cars-tech/')+tile('travel',2,'Travel','/category/travel-hotels/')+tile('tech',3,'Tech','/category/android/')+f'<button class="tile roll" type="button" data-roll>{pips(5)}<b>Roll the dice</b></button></nav>'+family()
     x+=shelf('Latest','/page/2/',posts[3:FIRST])+row()+shelf('Travel and hotels','/category/travel-hotels/',pick('travel'),'travel')
     return x+shelf('Cars','/category/cars-tech/',pick(['cars-tech','car-reviews']),'cars')+shelf('Electric cars','/category/electric-cars/',pick(['electric-cars']),'cars')+shelf('Phones and gadgets','/category/android/',pick(['android','mobile','apple','iphone','samsung']),'tech')
 def related(p,posts):
