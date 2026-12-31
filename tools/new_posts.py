@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds each new full-length YouTube video to the website as a story (Shorts are left out).
+"""Adds each new full-length YouTube video to the website as a story (Shorts become a row of tall pictures on the home page).
 Runs by itself from .github/workflows/new-videos.yml. No key needed: the story is the video's own description.
 If a GEMINI_API_KEY secret is added, the story is written up as a full article instead."""
 import re,os,sys,json,html,io,time,urllib.request,urllib.parse,datetime
@@ -49,6 +49,15 @@ def lead(p):
 def shelf(title,link,items,cls=''):
     if not items: return ''
     return f'<section class="shelf {cls}"><div class="head"><h2>{E(title)}</h2><a href="{link}">See all</a></div><div class="cards n{len(items)}">'+''.join(card(p) for p in items)+'</div></section>'
+def shorts(): 
+    try: return json.load(open(ROOT+'/tools/shorts.json'))
+    except FileNotFoundError: return []
+def small(v): return f'<a class="yt tall" data-yt-id="{v["id"]}" href="https://www.youtube.com/shorts/{v["id"]}"><span class="up"><img src="{v["img"]}" width="360" height="640" alt="" loading="lazy" decoding="async">{PLAY}</span><b>{E(v["title"])}</b></a>'
+def row(n=12):
+    """the newest Shorts, with at least three from every channel"""
+    L=shorts(); keep=[x for c in {v['from'] for v in L} for x in [v for v in L if v['from']==c][:3]]; keep+=[v for v in L if v not in keep][:max(0,n-len(keep))]
+    n=n if len(L)>=n else len(L)//6*6 or len(L); keep=keep[:n]   # whole rows only
+    keep.sort(key=lambda v:v['date'],reverse=True); return f'<section class="shelf shorts"><div class="head"><h2>Shorts</h2><a href="/shorts/">See all</a></div><div class="talls">{"".join(map(small,keep[:n]))}</div></section>' if keep else ''
 MAKES='alfa-romeo audi bentley bmw byd cadillac chevrolet citroen cupra dacia ferrari fiat fisker ford genesis honda hyundai jeep kia lamborghini leapmotor lucid mercedes mg mini nissan polestar porsche renault rivian seat smart tesla toyota vauxhall vw xpeng'.split()
 def pips(n):
     at={1:[(12,12)],2:[(7,7),(17,17)],3:[(6.5,6.5),(12,12),(17.5,17.5)],5:[(6.5,6.5),(17.5,6.5),(12,12),(6.5,17.5),(17.5,17.5)]}[n]
@@ -61,7 +70,7 @@ def home(posts):
     if T:
         n={m:sum(m in p['cats'] for p in posts) for m in MAKES}; top=sorted(sorted(MAKES,key=lambda m:-n[m])[:21],key=lambda m:C['categories'].get(m,m).lower())
         plates=''.join(f'<a href="/category/{m}/">{E(C["categories"][m])}</a>' for m in top if n[m] and m in C['categories'])
-        x='<h1 class="sr">Tech in the Car: car tech, CarPlay and electric car reviews</h1>'+lead(posts[0])+shelf('Latest','/page/2/',posts[1:FIRST])
+        x='<h1 class="sr">Tech in the Car: car tech, CarPlay and electric car reviews</h1>'+lead(posts[0])+shelf('Latest','/page/2/',posts[1:FIRST])+row()
         x+=f'<section class="shelf plates"><div class="head"><h2>Find your car</h2></div><nav aria-label="Car makes">{plates}</nav></section>'
         x+=shelf('Infotainment guides','/category/infotainment-guides/',pick(['infotainment-guides']))+shelf('Electric cars','/category/electric-cars/',pick(['electric-cars']))
         x+='<section class="promo"><h2>Free guide to car technology</h2><p>CarPlay, Android Auto, charging and screens, explained.</p><a class="btn" href="/ebook/">Get the free eBook</a></section>'
@@ -70,7 +79,7 @@ def home(posts):
     x='<h1 class="sr">Gazedice: the coolest tech, cars and travel</h1><div class="front">'+lead(posts[0])+f'<div class="side">{side}</div></div>'
     tile=lambda c,n,t,u: f'<a class="tile {c}" href="{u}">{pips(n)}<b>{t}</b></a>'
     x+='<nav class="dice" aria-label="Pick a subject">'+tile('cars',1,'Cars','/category/cars-tech/')+tile('travel',2,'Travel','/category/travel-hotels/')+tile('tech',3,'Tech','/category/android/')+f'<button class="tile roll" type="button" data-roll>{pips(5)}<b>Roll the dice</b></button></nav>'
-    x+=shelf('Latest','/page/2/',posts[3:FIRST])+shelf('Travel and hotels','/category/travel-hotels/',pick('travel'),'travel')
+    x+=shelf('Latest','/page/2/',posts[3:FIRST])+row()+shelf('Travel and hotels','/category/travel-hotels/',pick('travel'),'travel')
     return x+shelf('Cars','/category/cars-tech/',pick(['cars-tech','car-reviews']),'cars')+shelf('Electric cars','/category/electric-cars/',pick(['electric-cars']),'cars')+shelf('Phones and gadgets','/category/android/',pick(['android','mobile','apple','iphone','samsung']),'tech')
 def related(p,posts):
     dull={'youtube','news','reviews','automotive','car-reviews','cars-tech','tech-in-the-car','tech'}; mine=set(p['cats'])-dull; other=[q for q in posts if q['url']!=p['url'] and bool(q.get('travel'))==bool(p.get('travel'))]
@@ -162,8 +171,23 @@ def outputs(posts):
     m=rd('/sitemap.xml'); add=''.join(f'<url><loc>{BASE}{p["url"]}</loc><lastmod>{p["date"][:10]}</lastmod></url>\n' for p in posts if f'{BASE}{p["url"]}<' not in m); m=m.replace('</urlset>',add+'</urlset>'); wr('/sitemap.xml',m); wr('/wp-sitemap.xml',m)
     f=rd('/feed.xml'); i=f.find('<item>'); new=''.join(f'<item><title>{E(p["title"])}</title><link>{BASE}{p["url"]}</link><pubDate>{datetime.datetime.fromisoformat(p["date"]).strftime("%a, %d %b %Y %H:%M:%S %z")}</pubDate><guid isPermaLink="true">{BASE}{p["url"]}</guid><description>{E(p["excerpt"])}</description></item>\n' for p in posts[:10] if p.get('yt') and p['url'] not in f)
     if new: f=f[:i]+new+f[i:]; L=[x.end() for x in re.finditer('</item>',f)]; f=f[:L[19]]+f[L[-1]:] if len(L)>20 else f; wr('/feed.xml',f); wr('/feed/index.html',f)
+def add_shorts(S):
+    """Shorts have no story of their own: a tall picture on the home page and on /shorts/ that plays when tapped"""
+    L=shorts(); have={v['id'] for v in L}; new=[v for v in S if v['id'] not in have]
+    for v in new:
+        f=f'/wp-content/uploads/shorts/{v["id"]}.webp'; os.makedirs(ROOT+'/wp-content/uploads/shorts',exist_ok=True)
+        for q in ('oardefault','oar2','maxresdefault','hqdefault'):
+            try: im=Image.open(io.BytesIO(get(f'https://i.ytimg.com/vi/{v["id"]}/{q}.jpg',2))).convert('RGB'); break
+            except Exception: im=None
+        if not im: continue
+        w,h=im.size; k=min(w,h*9/16); im.crop((round((w-k)/2),round((h-k*16/9)/2),round((w+k)/2),round((h+k*16/9)/2))).resize((360,640),Image.LANCZOS).save(ROOT+f,quality=66,method=6)
+        t=re.sub('[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]','',re.sub(r'#\w+','',v['title'])); v['title']=re.sub(r'\s+',' ',t).strip() or 'Short'; v['img']=f; L.append(v); print('added Short',v['date'][:10],v['title'][:60])
+    if not new: return False
+    L.sort(key=lambda v:v['date'],reverse=True); json.dump(L[:120],open(ROOT+'/tools/shorts.json','w'),ensure_ascii=False,indent=0)
+    if os.path.exists(ROOT+'/shorts/index.html'): fill('/shorts/index.html','<header class="band"><h1>Shorts</h1></header><div class="talls">'+''.join(map(small,shorts()))+'</div>')
+    return True
 def main():
-    posts=json.load(open(ROOT+'/tools/posts.json')); done={p.get('yt') for p in posts}|set(C.get('skip',[])); V=[]; bad=0
+    posts=json.load(open(ROOT+'/tools/posts.json')); done={p.get('yt') for p in posts}|set(C.get('skip',[])); V=[]; S=[]; bad=0
     pages={}
     if not T:
         try: pages={x['yt']:'https://techinthecar.com'+x['url'] for x in json.loads(get('https://techinthecar.com/tools/posts.json')) if x.get('yt')}
@@ -173,10 +197,13 @@ def main():
         except Exception as e: print('YouTube did not answer for',ch['id'],e); bad+=1; continue
         for e in re.findall(r'<entry>.*?</entry>',x,re.S):
             g=lambda r:(html.unescape(m.group(1)) if (m:=re.search(r,e,re.S)) else ''); i=g(r'<yt:videoId>(.*?)<')
-            if i in done or '/shorts/' in g(r'rel="alternate" href="([^"]+)') or re.search(r'#shorts?\b',g('<title>(.*?)</title>'),re.I) or g('<published>(.*?)<')<C['since']: continue
+            if '/shorts/' in g(r'rel="alternate" href="([^"]+)') or re.search(r'#shorts?\b',g('<title>(.*?)</title>'),re.I): S.append({'id':i,'title':g('<title>(.*?)</title>'),'date':g('<published>(.*?)<'),'from':ch['id']}); continue
+            if i in done or g('<published>(.*?)<')<C['since']: continue
             V.append({'id':i,'title':g('<title>(.*?)</title>'),'desc':g('<media:description>(.*?)</media:description>'),'date':g('<published>(.*?)<'),'travel':ch['travel'],'page':pages.get(i)})
+    more=add_shorts(S)
     for v in sorted(V,key=lambda v:v['date']): add(v,posts)
     if V: outputs(posts); json.dump(posts,open(ROOT+'/tools/posts.json','w'),ensure_ascii=False,indent=0)
+    elif more: fill('/index.html',home(posts))
     else: print('nothing new')
     if bad==len(C['channels']): sys.exit('YouTube could not be reached')
 if __name__=='__main__': main()
